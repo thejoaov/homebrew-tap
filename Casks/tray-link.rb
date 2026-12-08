@@ -1,10 +1,10 @@
 cask "tray-link" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.1.1"
-  sha256 "63044a13183da030b88be85934c6ef59ea9ae30467206c852d3fceb55b008c3b"
+  version "3.1.2"
+  sha256 "7a615580569fedc819df0b149179b3280ff109ba323e32cba3552be69a3386ce"
 
-  url "https://github.com/thejoaov/tray-link/releases/download/v3.1.1/Tray-Link-macOS-universal.zip"
+  url "https://github.com/thejoaov/tray-link/releases/download/v3.1.2/Tray-Link-macOS-universal.zip"
   name "Tray Link"
   desc "Manage your projects from the system tray"
   homepage "https://github.com/thejoaov/tray-link"
